@@ -1,0 +1,12 @@
+{
+  "values": [
+    { "id": "cobblemon:nurse", "required": false },
+    { "id": "cobbledollars:cobble_merchant", "required": false },
+    { "id": "tmcraft:movetutor", "required": false },
+    { "id": "tmcraft:pokemonbreeder", "required": false },
+    { "id": "lumymon:kanto_cartographer", "required": false },
+    { "id": "lumymon:johto_cartographer", "required": false },
+    { "id": "lumymon:hoenn_cartographer", "required": false },
+    { "id": "lumymon:sinnoh_cartographer", "required": false }
+  ]
+}
