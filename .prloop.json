@@ -1,0 +1,1 @@
+{ "gate": "./gradlew build --no-daemon", "gateWeight": "light", "merge": "rebase", "gateIrrelevant": ["*.md"] }

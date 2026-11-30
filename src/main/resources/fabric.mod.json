@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pokeguard",
+  "version": "${version}",
+  "name": "PokeGuard",
+  "description": "Makes Pokémon, trainers and Pokémon NPCs immune to damage. Server-side; the protected entities are data-driven tags.",
+  "authors": ["wouthh"],
+  "contact": {
+    "homepage": "https://github.com/wouthh/pokeguard-fabric",
+    "sources": "https://github.com/wouthh/pokeguard-fabric",
+    "issues": "https://github.com/wouthh/pokeguard-fabric/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.wouthh.pokeguard.PokeGuard"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-entity-events-v1": "*",
+    "fabric-resource-loader-v0": "*"
+  }
+}

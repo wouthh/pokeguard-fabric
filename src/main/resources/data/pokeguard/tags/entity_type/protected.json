@@ -1,0 +1,9 @@
+{
+  "values": [
+    { "id": "cobblemon:pokemon", "required": false },
+    { "id": "cobblemon:npc", "required": false },
+    { "id": "rctmod:trainer", "required": false },
+    { "id": "rctmod:trainer_association", "required": false },
+    { "id": "cobbledollars:cobble_merchant", "required": false }
+  ]
+}

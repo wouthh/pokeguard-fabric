@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pokeguard-gametest",
+  "version": "1.0.0",
+  "name": "PokeGuard game tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["io.github.wouthh.pokeguard.test.PokeGuardGameTest"]
+  },
+  "depends": {
+    "pokeguard": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}
