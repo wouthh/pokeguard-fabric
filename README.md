@@ -38,7 +38,8 @@ out of the world (the vanilla `#minecraft:bypasses_invulnerability` damage type 
 
 PokeGuard needs Minecraft 1.21.1, Fabric Loader and [Fabric API](https://modrinth.com/mod/fabric-api).
 
-Put `pokeguard-<version>.jar` in the `mods` folder:
+Download `pokeguard-<version>.jar` from the [releases page](https://github.com/wouthh/pokeguard-fabric/releases), or
+build it yourself (see below). Put it in the `mods` folder:
 
 - **Dedicated server:** on the server only. Players can join with or without it.
 - **Singleplayer:** in your client's `mods` folder (singleplayer runs its own server).
