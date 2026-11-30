@@ -73,6 +73,11 @@ Work on a feature branch from `main` with normal commits and a ready PR. The rev
 `.prloop.json` (light gate, rebase merge). Merge by rebase only; never squash or merge-commit. Commits carry no
 co-author or generated-by trailers.
 
+Releases need the owner's go-ahead. Bump `version` in `gradle.properties` through a normal PR. After it merges,
+build the jar from that `main` commit and publish it with
+`gh release create v<version> build/libs/pokeguard-<version>.jar --target <commit>`, putting the jar's SHA-512 in
+the notes. The build is reproducible: building the same commit gives a byte-identical jar.
+
 ## Code Review Rules
 
 - Anything that runs on the client or must be installed on clients, or that adds a hard dependency on another mod,
