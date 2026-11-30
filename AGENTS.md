@@ -23,6 +23,8 @@ documentation; keep it in step with behaviour changes.
 - `gradlew`, `gradlew.bat`, `gradle/wrapper/`: the Gradle wrapper. Its jar matches Gradle's published checksum and
   `distributionSha256Sum` pins the distribution; replace them only with `./gradlew wrapper`, then check both.
 - `.prloop.json`: gate and merge method for the PR review loop.
+- `.trail/learnings/`: design decisions and ruled-out approaches from past sessions (plain markdown). Read
+  them before changing the damage hook or the tags.
 
 Generated and per-clone output (`build/`, `run/`, `.gradle/`, `/graft/`) is ignored; never commit it.
 
